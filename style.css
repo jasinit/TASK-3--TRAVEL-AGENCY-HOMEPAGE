@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Desktop View*/
+.main-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 3rem;
+  padding: 1.5rem;
+  background-color: rgb(6, 51, 99);
+  color: aliceblue;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  column-gap: 0.5rem;
+  color: aliceblue;
+}
+.logo-container i {
+  color: azure;
+}
+.header h2 {
+  font-size: 1.2rem;
+}
+nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  column-gap: 2rem;
+}
+
+nav ul a:hover {
+  text-decoration: underline;
+  color: burlywood;
+}
+nav a {
+  text-decoration: none;
+  color: rgb(236, 232, 232);
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  padding: 0rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(
+      rgba(152, 154, 165, 0.5),
+      rgba(33, 44, 53, 0.5)
+    ),
+    url(./images/NEW\ HERO\ IMAGE.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  position: relative;
+  top: 0;
+  bottom: 3rem;
+  right: 0;
+  left: 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: 1.5rem;
+}
+
+.hero-text {
+  color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+
+  column-gap: 0.6rem;
+}
+
+input {
+  width: 550px;
+  height: 30px;
+  padding: 1.2rem;
+  border-radius: 50px;
+  outline: none;
+  border: 1px solid #063363;
+}
+
+input:active {
+}
+input:focus {
+  border: 2.5px solid #456196;
+}
+
+input::placeholder {
+  color: rgb(168, 166, 166);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+.cta-btn {
+  display: flex;
+  align-items: center;
+}
+.cta-btn button {
+  width: 180px;
+  height: 40px;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: burlywood;
+  border-radius: 50px;
+  text-align: center;
+  color: aliceblue;
+  transition: background-color 0.3s ease;
+}
+
+.cta-btn button:active {
+  background-color: rgb(126, 80, 20);
+}
+img {
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px 4px 0 0;
+}
+
+.destination-cards {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.heading {
+  font-size: 1.2rem;
+  padding-left: 7.8rem;
+  margin-top: 1rem;
+}
+
+.destination {
+  background-color: ghostwhite;
+}
+.destination-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  padding: 1rem 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.dest-card {
+  border: 0.5px solid rgb(219, 214, 214);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex-basis: calc(25% - 0.2rem);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  background-color: whitesmoke;
+  transition: background-color 0.3s ease;
+}
+.dest-card:hover {
+  transform: matrix(1, 0, 0, 1, 0, -6);
+}
+.dest-heading,
+.dest-sub-heading,
+.pricing-and-button {
+  padding: 0 0.8rem 0.8rem 0.8rem;
+}
+
+.dest-sub-heading {
+  color: rgb(97, 99, 103);
+}
+.pricing-and-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 6rem;
+}
+
+.pricing p {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.pricing-btn button {
+  width: 100px;
+  height: 30px;
+  border-radius: 25px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background-color: #d6a319;
+  color: aliceblue;
+  transition: background-color 0.3s ease;
+}
+
+.pricing-btn button:hover {
+  background-color: #877555;
+}
+
+.pricing-btn button:active {
+  background-color: rgb(117, 59, 209);
+}
+
+.services-card-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  padding: 1.2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.features {
+  background-color: ghostwhite;
+}
+.service-card {
+  width: 300px;
+  height: 250px;
+  border: 0.5px solid rgb(214, 214, 219);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.8rem;
+  flex-basis: calc(27.3% - 0.2rem);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  text-align: center;
+  padding: 1.5rem;
+  justify-content: center;
+  background-color: rgb(204, 209, 231);
+}
+
+i {
+  color: rgb(6, 51, 99);
+  width: 40px;
+  font-size: 1.5rem;
+}
+.service-card-text h3 {
+  color: rgb(6, 51, 99);
+}
+.service-card-text p {
+  font-size: 1rem;
+}
+
+footer {
+  width: 100%;
+  height: 20px;
+  padding: 1rem 2rem 2rem 2rem;
+  background-color: rgb(6, 51, 99);
+  color: aliceblue;
+  text-align: center;
+}
